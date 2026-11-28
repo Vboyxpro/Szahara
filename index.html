@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fákat a Szaharába!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#kezdolap" class="brand" aria-label="Fákat a Szaharába kezdőlap">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8Z"/>
+        </svg>
+        <span>Fákat a Szaharába!</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Menü megnyitása">Menü</button>
+
+      <nav class="nav" id="mainNav">
+        <a href="#rolunk">Rólunk</a>
+        <a href="#projektek">Projektek</a>
+        <a href="#tamogatas">Támogatás</a>
+        <a href="#kapcsolat">Kapcsolat</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="kezdolap">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-image-wrap">
+          <img src="https://unsplash.com" alt="Facsemete ültetése száraz talajba">
+        </div>
+
+        <div class="hero-text">
+          <h1>Fákat a Szaharába!</h1>
+          <p class="lead">
+            Zöldítsük meg a sivatagot együtt. Csatlakozz a mozgalomhoz, és segíts visszaállítani a természet egyensúlyát Afrikában.
+          </p>
+          <a href="#tamogatas" class="btn-green">Tudj meg többet</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cards-section" id="rolunk">
+      <div class="container">
+        <div class="three-cols">
+          <article class="info-card" id="projektek">
+            <h2>Küldetésünk</h2>
+            <p>
+              Szárazságtűrő őshonos fajok ültetésével megállítjuk a sivatagosodást, megkötjük a homokot, és élhető mikroklímát teremtünk a helyi közösségek számára.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <h2>Eddigi hatásunk</h2>
+            <p>
+              Több mint 15 000 elültetett facsemete és 3 100 hektárnyi fokozatosan regenerálódó terület a Száhel-övezet határán, helyi gazdák bevonásával.
+            </p>
+          </article>
+
+          <article class="info-card" id="tamogatas">
+            <h2>Hogyan segíthetsz?</h2>
+            <p>
+              Egyetlen facsemete elültetése és gondozása is számít. Támogasd a következő ültetési szezont, vagy csatlakozz önkéntesként a programhoz.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-strip" id="kapcsolat">
+      <div class="container contact-inner">
+        <div>
+          <h3>Csatlakozz a következő ültetéshez</h3>
+          <p>Írj nekünk, ha támogatnád a projektet vagy kérdésed van.</p>
+        </div>
+        <form class="simple-form" id="joinForm">
+          <input type="email" id="joinEmail" placeholder="E-mail címed" required>
+          <button type="submit" class="btn-brown">Csatlakozom</button>
+        </form>
+      </div>
+      <p class="form-feedback container" id="formFeedback"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="copy">© 2025 Fákat a Szaharába! – Minden jog fenntartva.</span>
+      <div class="socials">
+        <a href="#kapcsolat" aria-label="X">X</a>
+        <a href="#kapcsolat" aria-label="Facebook">FB</a>
+        <a href="#kapcsolat" aria-label="Instagram">IG</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
